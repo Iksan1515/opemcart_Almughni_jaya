@@ -49,6 +49,11 @@ class Setting extends \Opencart\System\Engine\Controller {
 			}
 		}
 
+		if (defined('WASMER_ENV_CONFIG') && (int)$this->config->get('config_store_id') === 0) {
+			$this->config->set('config_url', HTTP_CATALOG);
+			$this->config->set('config_ssl', HTTP_CATALOG);
+		}
+
 		// Url
 		$this->registry->set('url', new \Opencart\System\Library\Url($this->config->get('config_url')));
 

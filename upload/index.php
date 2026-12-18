@@ -8,6 +8,9 @@ if (is_file('config.php')) {
 	require_once('config.php');
 }
 
+require_once(__DIR__ . '/system/wasmer-config.php');
+oc_load_wasmer_config('Catalog');
+
 // Install
 if (!defined('DIR_APPLICATION')) {
 	header('Location: install/index.php');
