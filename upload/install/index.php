@@ -35,6 +35,20 @@ define('DIR_LOGS', DIR_SYSTEM . 'storage/logs/');
 define('DIR_SESSION', DIR_SYSTEM . 'storage/session/');
 define('DIR_UPLOAD', DIR_SYSTEM . 'storage/upload/');
 
+foreach ([DIR_OPENCART . 'config.php', DIR_OPENCART . 'admin/config.php'] as $config_file) {
+	if (!is_file($config_file)) {
+		$file = fopen($config_file, 'x');
+
+		if ($file === false) {
+			error_log('OpenCart installer: unable to create configuration file: ' . $config_file);
+			http_response_code(500);
+			exit('OpenCart installer could not create the required configuration files. Check that the OpenCart directories are writable.');
+		}
+
+		fclose($file);
+	}
+}
+
 // Startup
 require_once(DIR_SYSTEM . 'startup.php');
 
