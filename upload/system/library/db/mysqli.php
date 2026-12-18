@@ -67,18 +67,22 @@ class MySQLi {
 
 		try {
 			$this->connection = mysqli_init() ?: null;
-			$use_ssl = $temp_ssl_key_file || $temp_ssl_cert_file || $temp_ssl_ca_file || (defined('DB_SSL') ? DB_SSL : filter_var(getenv('DB_SSL') ?: false, FILTER_VALIDATE_BOOLEAN));
+			$use_ssl = $temp_ssl_key_file || $temp_ssl_cert_file || $temp_ssl_ca_file || (\defined('DB_SSL') ? DB_SSL : filter_var(getenv('DB_SSL') ?: false, FILTER_VALIDATE_BOOLEAN));
 
 			if ($use_ssl) {
 				if ($temp_ssl_key_file || $temp_ssl_cert_file || $temp_ssl_ca_file) {
 					$this->connection->ssl_set($temp_ssl_key_file, $temp_ssl_cert_file, $temp_ssl_ca_file, null, null);
 				}
 
-				if (!defined('MYSQLI_CLIENT_SSL_VERIFY_SERVER_CERT')) {
-					throw new \Exception('Error: This PHP MySQLi client cannot verify database server certificates.');
-				}
+				$flags = MYSQLI_CLIENT_SSL;
 
-				$flags = MYSQLI_CLIENT_SSL | MYSQLI_CLIENT_SSL_VERIFY_SERVER_CERT;
+				if ($temp_ssl_ca_file) {
+					$flags |= MYSQLI_CLIENT_SSL_VERIFY_SERVER_CERT;
+				} elseif (\defined('MYSQLI_CLIENT_SSL_DONT_VERIFY_SERVER_CERT')) {
+					$flags |= MYSQLI_CLIENT_SSL_DONT_VERIFY_SERVER_CERT;
+				} else {
+					throw new \Exception('Error: This PHP MySQLi client cannot connect to the database without a trusted certificate authority.');
+				}
 
 				$this->connection->real_connect($hostname, $username, $password, $database, $port, null, $flags);
 			} else {
