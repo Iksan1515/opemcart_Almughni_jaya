@@ -39,7 +39,7 @@ function oc_load_wasmer_config(string $application): void {
 
 	$forwarded_protocol = strtolower(trim(explode(',', $_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '')[0]));
 	$scheme = $forwarded_protocol === 'https' || (!in_array($forwarded_protocol, ['http', 'https'], true) && (!empty($_SERVER['HTTPS']) && strtolower((string)$_SERVER['HTTPS']) !== 'off')) ? 'https' : 'http';
-	$http_server = $scheme . '://' . $host . '/';
+	$http_server = $scheme . '://' . $host . '/upload/';
 	$dir_opencart = dirname(__DIR__) . DIRECTORY_SEPARATOR;
 	$dir_system = $dir_opencart . 'system' . DIRECTORY_SEPARATOR;
 
