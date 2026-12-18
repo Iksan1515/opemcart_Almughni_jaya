@@ -1,4 +1,5 @@
 <?php
 
-header('Location: /upload/');
+$base = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'])), '/');
+header('Location: ' . $base . '/upload/');
 exit;
