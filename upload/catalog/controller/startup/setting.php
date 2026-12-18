@@ -36,6 +36,11 @@ class Setting extends \Opencart\System\Engine\Controller {
 			}
 		}
 
+		if (defined('WASMER_ENV_CONFIG') && (int)$this->config->get('config_store_id') === 0) {
+			$this->config->set('config_url', HTTP_CATALOG);
+			$this->config->set('config_ssl', HTTP_CATALOG);
+		}
+
 		// Setting
 		$this->load->model('setting/setting');
 
@@ -47,11 +52,6 @@ class Setting extends \Opencart\System\Engine\Controller {
 			} else {
 				$this->config->set($result['key'], json_decode($result['value'], true));
 			}
-		}
-
-		if (defined('WASMER_ENV_CONFIG') && (int)$this->config->get('config_store_id') === 0) {
-			$this->config->set('config_url', HTTP_CATALOG);
-			$this->config->set('config_ssl', HTTP_CATALOG);
 		}
 
 		// Url

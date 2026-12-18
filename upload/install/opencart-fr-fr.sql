@@ -1,15 +1,14 @@
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Database: `opencart`
 --
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
-SET
-sql_mode = '';
+SET sql_mode = '';
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_address_format`
@@ -18,7 +17,7 @@ sql_mode = '';
 INSERT INTO `oc_address_format` (`address_format_id`, `name`, `address_format`)
 VALUES (1, 'Address Format', '{firstname} {lastname}\r\n{company}\r\n{address_1}\r\n{address_2}\r\n{city}, {zone} {postcode}\r\n{country}');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_attribute`
@@ -37,7 +36,7 @@ VALUES (1, 6, 1),
        (10, 3, 7),
        (11, 3, 8);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_attribute_description`
@@ -56,7 +55,7 @@ VALUES (1, 1, 'Description'),
        (10, 1, 'test 7'),
        (11, 1, 'test 8');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_attribute_group`
@@ -68,7 +67,7 @@ VALUES (3, 2),
        (5, 3),
        (6, 4);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_attribute_group_description`
@@ -80,7 +79,7 @@ VALUES (3, 1, 'Mémoire'),
        (5, 1, 'Carte mère'),
        (6, 1, 'Processeur');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_banner`
@@ -91,7 +90,7 @@ VALUES (6, 'HP Products', 1),
        (7, 'Home Page Slideshow', 1),
        (8, 'Manufacturers', 1);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_banner_image`
@@ -113,7 +112,7 @@ VALUES (99, 7, 1, 'iPhone 6', 'index.php?route=product/product&amp;path=57&amp;p
        (111, 8, 1, 'Starbucks', '', 'catalog/demo/manufacturer/starbucks.png', 0),
        (112, 8, 1, 'Nintendo', '', 'catalog/demo/manufacturer/nintendo.png', 0);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_category`
@@ -159,7 +158,7 @@ VALUES (17, '', 0, 4, 1),
        (57, '', 0, 3, 1),
        (58, '', 52, 0, 1);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_category_description`
@@ -205,7 +204,7 @@ VALUES (28, 1, 'Moniteurs', '', 'Moniteurs', '', ''),
        (57, 1, 'Tablettes', '', 'Tablettes', '', ''),
        (58, 1, 'test 25', '', 'test 25', '', '');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_category_path`
@@ -284,7 +283,7 @@ VALUES (25, 25, 0),
        (56, 56, 1),
        (57, 57, 0);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_category_to_store`
@@ -330,7 +329,7 @@ VALUES (17, 0),
        (57, 0),
        (58, 0);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_country`
@@ -591,7 +590,7 @@ VALUES (1, 'AF', 'AFG', 1, 0, 1),
        (256, 'GG', 'GGY', 1, 0, 1),
        (257, 'JE', 'JEY', 1, 0, 1);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_country_description`
@@ -852,7 +851,7 @@ VALUES (1, 1, 'Afghanistan'),
        (256, 1, 'Guernesey'),
        (257, 1, 'Jersey');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_coupon`
@@ -863,7 +862,7 @@ VALUES ('-10% Discount', '2222', 'P', '10.0000', 0, 0, '0.0000', '2014-01-01', '
        ('Free Shipping', '3333', 'P', '0.0000', 0, 1, '100.0000', '2014-01-01', '2014-02-01', 10, '10', 0, '2009-03-14 21:13:53'),
        ('-10.00 Discount', '1111', 'F', '10.0000', 0, 0, '10.0000', '2014-01-01', '2020-01-01', 100000, '10000', 0, '2009-03-14 21:15:18');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_cron`
@@ -874,7 +873,7 @@ VALUES ('currency', 'Updates currency conversion values.', 'day', 'cron/currency
        ('gdpr', 'Deletes and send emails to customers who have requested their GPDR data to be deleted.', 'day', 'cron/gdpr', 1, '2014-09-25 14:40:00', '2014-09-25 14:40:00'),
        ('subscription', 'Processes subscriptions by creating new orders, charging customers and sending mails to customers telling them that their subscription has been processed.', 'day', 'cron/subscription', 0, '2014-09-25 14:40:00', '2014-09-25 14:40:00');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_currency`
@@ -890,7 +889,7 @@ VALUES ('Pound Sterling', 'GBP', '£', '', '2', 0.61250001, 1, '2014-09-25 14:40
        ('Chinese Yuan Renminbi', 'CNY', '¥', '', '2', 6.34510000, 0, '2018-02-16 12:00:00'),
        ('Australian Dollar', 'AUD', '$', '', '2', 1.26544000, 0, '2018-02-16 12:00:00');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_customer_group`
@@ -901,7 +900,7 @@ VALUES (1, 0, 1),
        (2, 0, 2),
        (3, 1, 3);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_customer_group_description`
@@ -912,7 +911,7 @@ VALUES (1, 1, 'Par Défaut', 'Groupe de clients par défaut'),
        (2, 1, 'Détail', 'Clients au détail'),
        (3, 1, 'Grossiste', 'Clients grossistes');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_custom_field`
@@ -947,7 +946,7 @@ VALUES (1, 'select', '', '', 'account', 0, 1),
        (27, 'textarea', '', '', 'affiliate', 0, 5),
        (28, 'time', '', '', 'affiliate', 0, 8);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_custom_field_customer_group`
@@ -982,7 +981,7 @@ VALUES (1, 1, 1),
        (27, 1, 1),
        (28, 1, 1);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_custom_field_description`
@@ -1016,7 +1015,7 @@ VALUES (1, 1, 'Sélectionner'),
        (26, 1, 'Texte'),
        (27, 1, 'Zone de Texte'),
        (28, 1, 'Heure');
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_custom_field_value`
@@ -1051,7 +1050,7 @@ VALUES (1, 1, 1),
        (45, 25, 0),
        (46, 25, 0);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_custom_field_value_description`
@@ -1086,7 +1085,7 @@ VALUES (1, 1, 1, 'Test 1'),
        (45, 1, 25, 'Test 2'),
        (46, 1, 25, 'Test 3');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_event`
@@ -1139,7 +1138,7 @@ VALUES ('activity_customer_add', 'Adds new customer entry in the activity log.',
        ('admin_mail_user_authorize', 'Sends mail login code to users email to authorize login from a new device.', 'admin/controller/common/authorize.send/after', 'mail/authorize', 1),
        ('admin_mail_user_authorize_reset', 'Sends reset link to user who`s account is locked out after 3 wrong authorize code login attempts.', 'admin/model/user/user.editCode/after', 'mail/authorize.reset', 1);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_extension`
@@ -1189,7 +1188,7 @@ VALUES ('opencart', 'currency', 'ecb'),
        ('opencart', 'report', 'subscription'),
        ('opencart', 'report', 'customer');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_extension_install`
@@ -1198,7 +1197,7 @@ VALUES ('opencart', 'currency', 'ecb'),
 INSERT INTO `oc_extension_install` (`extension_install_id`, `extension_id`, `extension_download_id`, `name`, `description`, `code`, `version`, `author`, `link`, `status`, `date_added`)
 VALUES (1, 0, 0, 'OpenCart Default Extensions', 'This extension contains all the default extensions for modules, currencies, payment methods, shipping methods, anti-fraud, themes, order totals and reports.', 'opencart', '1.0', 'OpenCart Ltd', 'http://www.opencart.com', 1, '2020-08-29 15:35:39');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_extension_path`
@@ -1601,7 +1600,7 @@ VALUES (1, 'opencart'),
        (1, 'opencart/catalog/view/template/total/shipping.twig'),
        (1, 'opencart/install.json');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_geo_zone`
@@ -1611,7 +1610,7 @@ INSERT INTO `oc_geo_zone` (`geo_zone_id`, `name`, `description`)
 VALUES (3, 'UK VAT Zone', 'UK VAT'),
        (4, 'UK Shipping', 'UK Shipping Zones');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_identifier`
@@ -1625,7 +1624,7 @@ VALUES ('Unité de Gestion des Stocks', 'SKU', 1),
        ('Numéro International Normalisé du Livre (ISBN)', 'ISBN', 1),
        ('Numéro de Pièce du Fabriquant', 'MPN', 1);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_information`
@@ -1637,7 +1636,7 @@ VALUES (1, 3, 1),
        (3, 4, 1),
        (4, 2, 1);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_information_description`
@@ -1649,7 +1648,7 @@ VALUES (1, 1, 'About Us', '&lt;p&gt;\r\n	About Us&lt;/p&gt;\r\n', 'About Us', ''
        (3, 1, 'Privacy Policy', '&lt;p&gt;\r\n	Privacy Policy&lt;/p&gt;\r\n', 'Privacy Policy', '', ''),
        (4, 1, 'Delivery Information', '&lt;p&gt;\r\n	Delivery Information&lt;/p&gt;\r\n', 'Delivery Information', '', '');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_information_to_store`
@@ -1661,7 +1660,7 @@ VALUES (1, 0),
        (3, 0),
        (4, 0);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_language`
@@ -1670,7 +1669,7 @@ VALUES (1, 0),
 INSERT INTO `oc_language` (`language_id`, `name`, `code`, `locale`, `sort_order`, `status`)
 VALUES (1, 'French', 'fr-fr', 'fr-fr,fr', 1, 1);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_layout`
@@ -1692,7 +1691,7 @@ VALUES (1, 'Home'),
        (13, 'Search'),
        (14, 'Blog');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_layout_module`
@@ -1708,7 +1707,7 @@ VALUES (1, 10, 'opencart.account', 'column_right', 1),
        (7, 3, 'opencart.category', 'column_left', 1),
        (8, 14, 'opencart.topic', 'column_left', 1);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_layout_route`
@@ -1732,7 +1731,7 @@ VALUES (1, 6, 0, 'account/%'),
        (15, 14, 0, 'cms/blog'),
        (16, 14, 0, 'cms/blog.info');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_length_class`
@@ -1743,7 +1742,7 @@ VALUES (1, '1.00000000'),
        (2, '10.00000000'),
        (3, '0.39370000');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_length_class_description`
@@ -1754,7 +1753,7 @@ VALUES (1, 1, 'Centimètre', 'cm'),
        (2, 1, 'Millimètre', 'mm'),
        (3, 1, 'Pouce', 'po');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_manufacturer`
@@ -1768,7 +1767,7 @@ VALUES (5, 'HTC', 'catalog/demo/htc_logo.jpg', 0),
        (9, 'Canon', 'catalog/demo/canon_logo.jpg', 0),
        (10, 'Sony', 'catalog/demo/sony_logo.jpg', 0);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_manufacturer_to_store`
@@ -1782,7 +1781,7 @@ VALUES (5, 0),
        (9, 0),
        (10, 0);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_module`
@@ -1794,7 +1793,7 @@ VALUES (1, 'Category Banner', 'opencart.banner', '{"name":"Category Banner","ban
        (3, 'Homepage Slideshow', 'opencart.banner', '{"name":"Homepage Slideshow","banner_id":"7","effect":"slide","items":"1","controls":"1","indicators":"1","interval":"5000","width":"1140","height":"380","status":"1"}'),
        (4, 'Homepage Manufacturers', 'opencart.banner', '{"name":"Homepage Manufacturers","banner_id":"8","effect":"slide","items":"5","controls":"1","indicators":"1","interval":"5000","width":"130","height":"100","status":"1"}');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_option`
@@ -1813,7 +1812,7 @@ VALUES (1, 'radio', 1),
        (11, 'select', 10),
        (12, 'date', 11);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_option_description`
@@ -1832,7 +1831,7 @@ VALUES (1, 1, 'Bouton Radio'),
        (12, 1, 'Date de Livraison'),
        (11, 1, 'Taille');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_option_value`
@@ -1854,7 +1853,7 @@ VALUES (43, 1, '', 3),
        (47, 11, '', 2),
        (48, 11, '', 3);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_option_value_description`
@@ -1876,7 +1875,7 @@ VALUES (43, 1, 1, 'Grand'),
        (47, 1, 11, 'Moyen'),
        (46, 1, 11, 'Petit');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_order_status`
@@ -1898,7 +1897,7 @@ VALUES (2, 1, 'En Cours de Traitement'),
        (15, 1, 'Traitée'),
        (14, 1, 'Expiré');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_product`
@@ -1925,7 +1924,7 @@ VALUES (28, 0, 'Product 1', '', '', '', 939, 7, 'catalog/demo/htc_touch_hd_1.jpg
        (48, 0, 'product 20', 'test 2', '', '', 995, 5, 'catalog/demo/ipod_classic_1.jpg', 8, 1, 100.0000, 0, 9, '2009-02-08', 1.00000000, 1, 0.00000000, 0.00000000, 0.00000000, 2, 1, 1, 0, 0, 1, '2009-02-08 17:21:51', '2011-09-30 01:07:06'),
        (49, 0, 'SAM1', '', '', '', 0, 8, 'catalog/demo/samsung_tab_1.jpg', 0, 1, 199.9900, 0, 9, '2011-04-25', 0.00000000, 1, 0.00000000, 0.00000000, 0.00000000, 1, 1, 1, 0, 1, 1, '2011-04-26 08:57:34', '2011-09-30 01:06:23');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_product_attribute`
@@ -1938,7 +1937,7 @@ VALUES (43, 2, 1, '1'),
        (42, 3, 1, '100mhz'),
        (47, 2, 1, '4');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_product_description`
@@ -1991,7 +1990,7 @@ Display&lt;/p&gt;\r\n&lt;ul&gt;\r\n	&lt;li&gt;\r\n		Hauteur : 21,3 pouces (54,3 
         '&lt;p&gt;\r\n	Le matériel de presse de Canon pour lʼEOS 5D déclare quʼil ''définit une nouvelle catégorie de reflex numériquesʼ, et bien que nous ne soyons généralement pas trop préoccupés par le discours marketing, cette déclaration est clairement assez précise. LʼEOS 5D est différent de tout reflex numérique précédent en ce quʼil combine un capteur plein format (taille 35 mm) de haute résolution (12,8 mégapixels) avec un boîtier relativement compact (légèrement plus grand que lʼEOS 20D, bien quʼen main, il semble nettement plus ''massifʼ). LʼEOS 5D est destiné à se positionner entre lʼEOS 20D et les reflex numériques professionnels EOS-1D. Une différence importante par rapport à ces derniers est que lʼEOS 5D nʼa pas de joints dʼétanchéité environnementaux. Bien que Canon ne fasse pas spécifiquement référence à lʼEOS 5D comme à un reflex numérique ''professionnelʼ, il séduira évidemment les professionnels qui souhaitent un reflex numérique de haute qualité dans un boîtier plus léger que lʼEOS-1D. Il attirera sans aucun doute également les propriétaires actuels de lʼEOS 20D (espérons simplement quʼils nʼont pas acheté trop dʼobjectifs EF-S...). äë&lt;/p&gt;\r\n',
         '', 'Canon EOS 5D', '', '');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_product_discount`
@@ -2002,7 +2001,7 @@ VALUES (440, 42, 1, 30, 1, '66.0000', '0000-00-00', '0000-00-00'),
        (439, 42, 1, 20, 1, '77.0000', '0000-00-00', '0000-00-00'),
        (438, 42, 1, 10, 1, '88.0000', '0000-00-00', '0000-00-00');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_product_image`
@@ -2071,7 +2070,7 @@ VALUES (2345, 30, 'catalog/demo/canon_eos_5d_2.jpg', 0),
        (2314, 42, 'catalog/demo/canon_eos_5d_1.jpg', 0),
        (2313, 42, 'catalog/demo/canon_eos_5d_2.jpg', 0);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_product_option`
@@ -2091,7 +2090,7 @@ VALUES (224, 35, 11, '', 1),
        (220, 42, 10, '2011-02-20 22:25', 1),
        (226, 30, 5, '', 1);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_product_option_value`
@@ -2115,7 +2114,7 @@ VALUES (1, 217, 42, 5, 41, 100, 0, '1.0000', '+', 0, '+', '1.00000000', '+'),
        (16, 226, 30, 5, 40, 5, 1, '0.0000', '+', 0, '+', '0.00000000', '+'),
        (15, 226, 30, 5, 39, 2, 1, '0.0000', '+', 0, '+', '0.00000000', '+');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_product_related`
@@ -2127,7 +2126,7 @@ VALUES (40, 42),
        (42, 40),
        (42, 41);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_product_reward`
@@ -2154,7 +2153,7 @@ VALUES (515, 42, 1, 100),
        (355, 32, 1, 0),
        (521, 49, 1, 1000);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_product_to_category`
@@ -2192,7 +2191,7 @@ VALUES (28, 20),
        (48, 34),
        (49, 57);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_product_to_store`
@@ -2219,7 +2218,7 @@ VALUES (28, 0),
        (48, 0),
        (49, 0);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_return_action`
@@ -2231,7 +2230,7 @@ VALUES (1, 1, 'En attente du retour'),
        (3, 1, 'Remplacement envoyé'),
        (4, 1, 'Remboursé');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_return_reason`
@@ -2244,7 +2243,7 @@ VALUES (1, 1, 'Défectueux à lʼarrivée'),
        (4, 1, 'Défaut, veuillez fournir des détails'),
        (5, 1, 'Autre, veuillez fournir des détails');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_return_status`
@@ -2255,7 +2254,7 @@ VALUES (1, 1, 'En attente'),
        (3, 1, 'Terminé'),
        (2, 1, 'En attente de produits');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_setting`
@@ -2483,7 +2482,7 @@ VALUES (0, 'config', 'config_shared', '0', 0),
        (0, 'total_coupon', 'total_coupon_sort_order', '4', 0),
        (0, 'total_coupon', 'total_coupon_status', '1', 0);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_seo_url`
@@ -2569,7 +2568,7 @@ VALUES (0, 1, 'product_id', '47', 'hp-lp3065', 1),
        (0, 1, 'route', 'cms/blog', 'blog', -1),
        (0, 1, 'route', 'cms/blog.info', 'article', -1);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_statistics`
@@ -2584,7 +2583,7 @@ VALUES (1, 'order_sale', 0),
        (6, 'product', 0),
        (7, 'review', 0);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_stock_status`
@@ -2596,7 +2595,7 @@ VALUES (7, 1, 'En stock'),
        (5, 1, 'En rupture de stock'),
        (6, 1, '2-3 jours');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_subscription_plan`
@@ -2607,7 +2606,7 @@ VALUES (1, 'day', 0, 1, 1, 0),
        (2, 'month', 10, 1, 1, 0),
        (3, 'day', 0, 1, 1, 0);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_subscription_plan_description`
@@ -2618,7 +2617,7 @@ VALUES (1, 1, 'Quotidien'),
        (2, 1, 'Hebdomadaire'),
        (3, 1, 'Mensuel');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_subscription_status`
@@ -2633,7 +2632,7 @@ VALUES (1, 1, 'En attente'),
        (6, 1, 'Échoué'),
        (7, 1, 'Refusé');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_tax_class`
@@ -2643,7 +2642,7 @@ INSERT INTO `oc_tax_class` (`tax_class_id`, `title`, `description`)
 VALUES (9, 'Taxable Goods', 'Taxed goods'),
        (10, 'Downloadable Products', 'Downloadable');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_tax_rate`
@@ -2653,7 +2652,7 @@ INSERT INTO `oc_tax_rate` (`tax_rate_id`, `geo_zone_id`, `name`, `rate`, `type`)
 VALUES (86, 3, 'VAT (20%)', '20.0000', 'P'),
        (87, 3, 'Eco Tax (-2.00)', '2.0000', 'F');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_tax_rate_to_customer_group`
@@ -2663,7 +2662,7 @@ INSERT INTO `oc_tax_rate_to_customer_group` (`tax_rate_id`, `customer_group_id`)
 VALUES (86, 1),
        (87, 1);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_tax_rule`
@@ -2675,7 +2674,7 @@ VALUES (121, 10, 86, 'payment', 1),
        (128, 9, 86, 'shipping', 1),
        (127, 9, 87, 'shipping', 2);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_user_group`
@@ -2692,7 +2691,7 @@ VALUES (1, 'Administrator', '{\"access\":[\"catalog\\/attribute\",\"catalog\\/at
        (8, 'Analysis', ''),
        (9, 'Content WritIng', '');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_weight_class`
@@ -2704,7 +2703,7 @@ VALUES (1, '1.00000000'),
        (3, '2.20460000'),
        (4, '35.27400000');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_weight_class_description`
@@ -2716,7 +2715,7 @@ VALUES (1, 1, 'Kilogramme', 'kg'),
        (3, 1, 'Livre', 'lb'),
        (4, 1, 'Once', 'oz');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_zone`
@@ -6796,7 +6795,7 @@ VALUES (4466, 126, 'MK001', 1),
        (4472, 126, 'MK007', 1),
        (4473, 126, 'MK008', 1);
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_zone_description`
@@ -10876,7 +10875,7 @@ VALUES (4466, 1, 'Vardarski'),
        (4472, 1, 'Severoistočen'),
        (4473, 1, 'Skopski');
 
------------------------------------------------------------
+-- -----------------------------------------------------------
 
 --
 -- Dumping data for table `oc_zone_to_geo_zone`

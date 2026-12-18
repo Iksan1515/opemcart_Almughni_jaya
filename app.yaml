@@ -1,0 +1,19 @@
+kind: wasmer.io/App.v0
+name: opemcart_almughni_jaya
+owner: iksan1515
+app_id: da_RjPIgtQUM7jP
+enableDatabase: true
+enable_email: true
+env:
+  PHPIX_PHP_THREADS: "4"
+annotations:
+  anybuild.run/config:
+    app_subdir: upload
+    commands:
+      build: ""
+      install: ""
+      start: php -S 0.0.0.0:$PORT
+    name: upload
+    php_architecture: 32-bit
+    php_version: "8.3"
+    phpix: true
